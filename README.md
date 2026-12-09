@@ -2,7 +2,7 @@
   <h1>Hello there 👋 I am Nicholas Cheng</h1>
 </div>
 
-Hello I am Nicholas Cheng, currently a year 4 undergraduate computer science student at National Unniversity of Singapore. I am also persuing a minor in Data Analytics.
+Hello I am Nicholas Cheng, a graduate in computer science.
 
 I am always open minded in learning and trying out new things. 
 
